@@ -11,7 +11,7 @@ color schemes come from the original theme files converted by OpenIDEA's importe
 """
 authors = ["Dan Vega", "huqihang"]
 license = "MIT"
-homepage = "https://github.com/huqh2/kiln-theme-openidea"
+homepage = "https://github.com/A11Might/kiln-theme-openidea"
 engines.openidea = "^1.0"
 categories = ["themes"]
 
