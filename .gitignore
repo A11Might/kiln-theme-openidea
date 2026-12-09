@@ -1,0 +1,3 @@
+# Publisher signing keys and build artifacts, never commit
+*.key
+*.oiplugin

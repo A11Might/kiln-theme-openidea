@@ -1,0 +1,24 @@
+id = "kohath.kiln-theme"
+name = "Kiln Theme (OpenIDEA Port)"
+version = "0.1.1"
+description = """
+Kiln Light and Kiln Dark for OpenIDEA: warm charcoal and cream surfaces, \
+a clay orange accent, and calm, earthy syntax colors.
+
+Ported from danvega/kiln-theme (MIT) — the original IntelliJ theme by Dan Vega. \
+The UI tokens were re-mapped onto OpenIDEA's native theme system; the editor \
+color schemes come from the original theme files converted by OpenIDEA's importer.
+"""
+authors = ["Dan Vega", "A11Might"]
+license = "MIT"
+homepage = "https://github.com/A11Might/kiln-theme-openidea"
+engines.openidea = "^1.0"
+categories = ["themes"]
+
+[[contributes.themes]]
+path = "themes/kiln-light.theme.json"
+editor-scheme = "themes/kiln-light.scheme.json"
+
+[[contributes.themes]]
+path = "themes/kiln-dark.theme.json"
+editor-scheme = "themes/kiln-dark.scheme.json"
